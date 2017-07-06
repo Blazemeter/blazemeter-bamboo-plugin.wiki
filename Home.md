@@ -1,0 +1,2 @@
+BlazeMeter plugin for Bamboo Atlassian CI system allows to integrate [cloud load tests](https://www.blazemeter.com) with Bamboo build plan.
+Here is [brief description of plugin](https://marketplace.atlassian.com/plugins/com.blazemeter.bamboo.plugin.BlazeMeterBamboo/server/overview)
