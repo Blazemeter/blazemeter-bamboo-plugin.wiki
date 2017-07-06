@@ -13,3 +13,6 @@ This status is set in next cases:
 `FAILED`
 - test has thresholds and they were violated;
 - Bamboo job got error on `/test/start` request;
+
+NOTE: 
+If you have two BlazeMeter steps in one plan, 1rst was `SUCCESS` and 2nd was `FAILED`, than the whole build will be marked as `FAILED`. If 1st was `FAILED` than 2nd won't be executed by default. You can place it to `Final Tasks` in `Job Configuration` to make Bamboo execute it in this case. 
