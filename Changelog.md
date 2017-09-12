@@ -1,12 +1,14 @@
-#### v2.1.77
+#### v3.0
 
 ##### Officially supported/verified setup:
 
-Bamboo version 5.13.0.1
+Bamboo version 6.1.0
 Server - Ubuntu 14.04.5; java version "1.8.0_131"
-Agent - CentOS 7, java version "1.8.0_131"; atlassian-bamboo-agent-installer-5.13.0.1.jar
+Agent - CentOS 7, java version "1.8.0_131"; atlassian-bamboo-agent-installer-6.1.0.jar
 
 ##### Features:
+
+Migrating to [Basic Authentication API keys](https://guide.blazemeter.com/hc/en-us/articles/115002213289-BlazeMeter-API-keys--BlazeMeter-API-keys)
 
 [Remote agents support](https://confluence.atlassian.com/bamboo/bamboo-remote-agent-installation-guide-289276832.html);
 
