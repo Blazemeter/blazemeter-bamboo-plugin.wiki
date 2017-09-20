@@ -10,7 +10,7 @@ Add to $BAMBOO_HOME/conf/catalina.properties the following:
 
 `http.proxyPass=<PASSWORD>`
 
-Set up proxy on Atlassiab Bamboo remote agent:
+Set up proxy on Atlassian Bamboo remote agent:
 
 Open `${BAMBOO_REMOTE_AGENT_HOME}/conf/wrapper.conf`
 
