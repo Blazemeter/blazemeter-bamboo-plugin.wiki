@@ -22,6 +22,6 @@ Add the following entries to it:
 
 `wrapper.java.additional.5=-Dhttp.proxyUser=<proxyName>`
 
-`wrapper.java.additional.6=-Dhttp.proxyPassword=<proxyPassword>`
+`wrapper.java.additional.6=-Dhttp.proxyPass=<proxyPass>`
 
 `wrapper.java.additional.7=-Dhttp.nonProxyHosts=<AtlassianBambooServerHost>`
