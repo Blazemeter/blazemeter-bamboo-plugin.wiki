@@ -2,9 +2,9 @@
 
 ##### Officially supported/verified setup:
 
-Bamboo version 6.1.0
+Bamboo version 6.1.1
 Server - Ubuntu 14.04.5; java version "1.8.0_131"
-Agent - CentOS 7, java version "1.8.0_131"; atlassian-bamboo-agent-installer-6.1.0.jar
+Agent - CentOS 7, java version "1.8.0_131"; atlassian-bamboo-agent-installer-6.1.1.jar
 
 ##### Features:
 
