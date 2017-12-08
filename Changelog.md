@@ -1,3 +1,6 @@
+#### v3.1(Upcoming)  
+* Migrating to [BlazeMeter Api Client](https://github.com/Blazemeter/blazemeter-api-client)
+
 #### v3.0
 
 ##### Officially supported/verified setup:
@@ -8,28 +11,23 @@ Agent - CentOS 7, java version "1.8.0_131"; atlassian-bamboo-agent-installer-6.1
 
 ##### Features:
 
-Migrating to [Basic Authentication API keys](https://guide.blazemeter.com/hc/en-us/articles/115002213289-BlazeMeter-API-keys--BlazeMeter-API-keys)
+* Migrating to [Basic Authentication API keys](https://guide.blazemeter.com/hc/en-us/articles/115002213289-BlazeMeter-API-keys--BlazeMeter-API-keys)  
+* [Remote agents support](https://confluence.atlassian.com/bamboo/bamboo-remote-agent-installation-guide-289276832.html);
 
-[Remote agents support](https://confluence.atlassian.com/bamboo/bamboo-remote-agent-installation-guide-289276832.html);
-
-[OkHttp](square.github.io/okhttp/) migration;
-
-Junit/Jtl report downloading from BlazeMeter server;
-
-Pushing notes/jmeter properties to test session;
+* [OkHttp](square.github.io/okhttp/) migration;
+* Junit/Jtl report downloading from BlazeMeter server;
+* Pushing notes/jmeter properties to test session;
 
 
 ##### Known issues:
 
-If test is stopped/aborted on Bamboo side then certain logs will not show up in Bamboo
+* If test is stopped/aborted on Bamboo side then certain logs will not show up in Bamboo
 
 
 
 
 #### v2.0.20
 
-Supports single tests and tests collections;
-
-Marks build status according to test result.
-
-[Pipeline](https://jenkins.io/doc/book/pipeline/) support;
+* Supports single tests and tests collections;  
+* Marks build status according to test result.  
+* [Pipeline](https://jenkins.io/doc/book/pipeline/) support;  
