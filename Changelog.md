@@ -1,6 +1,12 @@
 #### v3.1(Upcoming)  
 * Migrating to [BlazeMeter Api Client](https://github.com/Blazemeter/blazemeter-api-client)
 
+##### Officially supported/verified setup:
+
+Bamboo version 6.2.2
+Server - Ubuntu 16.04.3; java version "1.8.0_131"
+Agent - CentOS 7, java version "1.8.0_131"; atlassian-bamboo-agent-installer-6.2.2.jar
+
 #### v3.0
 
 ##### Officially supported/verified setup:
