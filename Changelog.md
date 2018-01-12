@@ -1,4 +1,4 @@
-#### v3.1(Upcoming)  
+#### v3.1
 * Migrating to [BlazeMeter Api Client](https://github.com/Blazemeter/blazemeter-api-client)
 * Added log file for server part of plugin. It's located in ${CATALINA_HOME}/logs/bzm-log
 
