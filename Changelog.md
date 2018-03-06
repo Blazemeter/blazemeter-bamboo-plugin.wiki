@@ -1,7 +1,7 @@
 
 #### 3.2 (upcoming)
 - `FIXED` - bzm-log file contains logs only from one Master
-- `CHANGES` - update blazemeter-api-client dependency to version 1.6
+- `CHANGES` - update blazemeter-api-client dependency to version 1.6 ([changelog](https://github.com/Blazemeter/blazemeter-api-client/wiki/Changelog#16-2nd-of-march-2018))
 
 #### 3.1
 * Migrating to [BlazeMeter Api Client](https://github.com/Blazemeter/blazemeter-api-client)
