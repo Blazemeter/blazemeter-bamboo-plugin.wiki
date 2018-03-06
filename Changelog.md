@@ -1,4 +1,9 @@
-#### v3.1
+
+#### 3.2 (upcoming)
+- `FIXED` - bzm-log file contains logs only from one Master
+- `CHANGES` - update blazemeter-api-client dependency to version 1.6
+
+#### 3.1
 * Migrating to [BlazeMeter Api Client](https://github.com/Blazemeter/blazemeter-api-client)
 * Added log file for server part of plugin. It's located in ${CATALINA_HOME}/logs/bzm-log
 
@@ -8,7 +13,7 @@ Bamboo version 6.3.0
 Server - Ubuntu 16.04.3; java version "1.8.0_131"
 Agent - CentOS 7, java version "1.8.0_131"; atlassian-bamboo-agent-installer-6.3.0.jar
 
-#### v3.0
+#### 3.0
 
 ##### Officially supported/verified setup:
 
@@ -33,7 +38,7 @@ Agent - CentOS 7, java version "1.8.0_131"; atlassian-bamboo-agent-installer-6.3
 
 
 
-#### v2.0.20
+#### 2.0.20
 
 * Supports single tests and tests collections;  
 * Marks build status according to test result.  
