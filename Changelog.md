@@ -1,5 +1,5 @@
 
-#### 3.2 (upcoming)
+#### 3.2
 - `FIXED` - bzm-log file contains logs only from one Master
 - `CHANGES` - update blazemeter-api-client dependency version from `1.2` to `1.8` ([changelog](https://github.com/Blazemeter/blazemeter-api-client/wiki/Changelog))
 
