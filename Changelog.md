@@ -2,7 +2,7 @@
 ### 3.3 (4th of April, 2018)
 - `ADDED` - link to BlazeMeter report 
 
-_Limitations:If Build in progress state (does not finished or interrupted) 'BlazeMeter Report tab' will not display. Also this tab does not display for Job builds, that does not contains BlazeMeter Build Step_
+_Limitations: If Build in progress state (does not finished or interrupted) 'BlazeMeter Report tab' will not display. Also this tab does not display for Job builds, that does not contains BlazeMeter Build Step_
 
 ### 3.2 (15th of March, 2018)
 - `FIXED` - bzm-log file contains logs only from one Master
