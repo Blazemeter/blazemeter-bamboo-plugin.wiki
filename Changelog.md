@@ -1,3 +1,6 @@
+### 3.3 (27th of june, 2018)
+- Added workspace selection
+- Updated plugin compatibility to the latest Bamboo version (6.6.0)
 
 ### 3.3 (4th of April, 2018)
 - `ADDED` - link to BlazeMeter report 
