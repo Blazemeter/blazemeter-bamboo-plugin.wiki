@@ -1,4 +1,4 @@
-### 3.3 (27th of June, 2018)
+### 3.3.135 (27th of June, 2018)
 - Added workspace selection
 - Updated plugin compatibility to the latest Bamboo version (6.6.0)
 
